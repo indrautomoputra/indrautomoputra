@@ -47,7 +47,7 @@
 
 ### Pull request terbaru
 
-- [Tampilkan semua proyek di profil](https://github.com/indrautomoputra/indrautomoputra/pull/1) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (terbuka)
+- [Tampilkan semua proyek dan pembaruan otomatis](https://github.com/indrautomoputra/indrautomoputra/pull/1) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
 - [Tambahkan README versi bahasa Inggris](https://github.com/indrautomoputra/aiot_imora/pull/6) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
 - [Perjelas pembuka README untuk pengunjung baru](https://github.com/indrautomoputra/aiot_imora/pull/5) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
 - [Perbesar banner AIOT IMORA di terminal](https://github.com/indrautomoputra/aiot_imora/pull/4) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
