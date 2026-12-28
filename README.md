@@ -44,10 +44,10 @@
 
 ### Pull request terbaru
 
+- [Sembunyikan tiga repo dari profil](https://github.com/indrautomoputra/indrautomoputra/pull/2) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
 - [Tampilkan semua proyek dan pembaruan otomatis](https://github.com/indrautomoputra/indrautomoputra/pull/1) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
 - [Tambahkan README versi bahasa Inggris](https://github.com/indrautomoputra/aiot_imora/pull/6) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
 - [Perjelas pembuka README untuk pengunjung baru](https://github.com/indrautomoputra/aiot_imora/pull/5) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
 - [Perbesar banner AIOT IMORA di terminal](https://github.com/indrautomoputra/aiot_imora/pull/4) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
-- [Tambah ikon EOC (pusat operasi darurat)](https://github.com/indrautomoputra/rc-style-guide/pull/13) di [rc-style-guide](https://github.com/indrautomoputra/rc-style-guide) (digabung)
 
 <!-- AKTIVITAS:SELESAI -->
