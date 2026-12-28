@@ -1,0 +1,32 @@
+name: Pembaruan terbaru
+on:
+  schedule:
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/aktivitas.sh"
+      - ".github/workflows/aktivitas.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  aktivitas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Perbarui README
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFIL: ${{ github.event.repository.name }}
+        run: bash .github/scripts/aktivitas.sh "$GITHUB_REPOSITORY_OWNER"
+      - name: Simpan jika berubah
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Perbarui daftar pembaruan"
+          git push -q
