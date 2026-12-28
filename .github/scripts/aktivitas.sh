@@ -3,12 +3,15 @@
 set -euo pipefail
 user="$1"
 isi="$(mktemp)"
+# Repo yang tidak ditampilkan di profil
+export SEMBUNYI="kanban-template sample-report-imcell streakly"
+kecuali="$(printf " -repo:$user/%s" $SEMBUNYI)"
 
 for tanda in MULAI SELESAI; do
   [ "$(grep -c "^<!-- AKTIVITAS:$tanda -->" README.md)" = 1 ] || { echo "Penanda AKTIVITAS:$tanda tidak ditemukan" >&2; exit 1; }
 done
 
-gh api graphql -f user="$user" -f cari="author:$user is:pr is:public sort:created-desc" -f query='
+gh api graphql -f user="$user" -f cari="author:$user is:pr is:public sort:created-desc$kecuali" -f query='
 query($user: String!, $cari: String!) {
   user(login: $user) {
     repositories(first: 20, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER, orderBy: {field: PUSHED_AT, direction: DESC}) {
@@ -24,7 +27,7 @@ def status: {MERGED: "digabung", OPEN: "terbuka", CLOSED: "ditutup"}[.];
 "### Repo yang baru diperbarui", "",
 "| Tanggal | Repo | Perubahan terakhir |", "|---|---|---|",
 ([.data.user.repositories.nodes[]
-  | select(.name != $ENV.PROFIL and .defaultBranchRef != null)
+  | select(.name != $ENV.PROFIL and (.name | IN($ENV.SEMBUNYI | split(" ")[]) | not) and .defaultBranchRef != null)
   | . as $r
   | (first(.defaultBranchRef.target.history.nodes[] | select(.messageHeadline | startswith("Merge ") | not)))
   | {tgl: .committedDate, baris: "| \(.committedDate[:10]) | [\($r.name)](\($r.url)) | [\(.messageHeadline | aman)](\(.url)) |"}]
