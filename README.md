@@ -39,18 +39,18 @@
 
 | Tanggal | Repo | Perubahan terakhir |
 |---|---|---|
+| 2026-12-29 | [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) | [Rapikan sidebar, header, tabel, dan pakai ikon berwarna di mode terang](https://github.com/indrautomoputra/peta-risiko-palopo/commit/db347aac1988caf9cbaf11ed93377bfdcec82ccd) |
+| 2026-12-29 | [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) | [Tambah menu Bekal lapangan: daftar periksa dan tugas tim](https://github.com/indrautomoputra/ENA_toolkit/commit/528338c133d6529dafee049d56b9e5f5ca1854e4) |
 | 2026-12-28 | [music-imora](https://github.com/indrautomoputra/music-imora) | [Add Imora Musik, an installable music player](https://github.com/indrautomoputra/music-imora/commit/356f068d860923ae4ffbad91f20ad01753623697) |
 | 2026-12-28 | [imora](https://github.com/indrautomoputra/imora) | [Add EOC PMI Sulawesi Selatan to portfolio](https://github.com/indrautomoputra/imora/commit/a86d0c5396d0a3b0199619aaf21c7c11dced7633) |
 | 2026-12-28 | [aiot_imora](https://github.com/indrautomoputra/aiot_imora) | [Tambahkan README versi bahasa Inggris](https://github.com/indrautomoputra/aiot_imora/commit/b5334130d7be9856423cfaff7861515f5592a4d9) |
-| 2026-12-25 | [rc-style-guide](https://github.com/indrautomoputra/rc-style-guide) | [Tambah ikon EOC (pusat operasi darurat)](https://github.com/indrautomoputra/rc-style-guide/commit/b97f78e8f48248d8df6248b99877f81629ecc78b) |
-| 2026-12-25 | [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) | [Perbaiki judul kartu yang terpotong dan terjepit](https://github.com/indrautomoputra/ENA_toolkit/commit/712ccd3887028f97cba2b2d4ed86f2ded1d0f6cc) |
 
 ### Pull request terbaru
 
-- [Tambah EOC PMI Sulawesi Selatan ke portofolio](https://github.com/indrautomoputra/imora/pull/1) di [imora](https://github.com/indrautomoputra/imora) (digabung)
-- [Perbaiki tagline dan tambahkan media sosial](https://github.com/indrautomoputra/indrautomoputra/pull/3) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
-- [Sembunyikan tiga repo dari profil](https://github.com/indrautomoputra/indrautomoputra/pull/2) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
-- [Tampilkan semua proyek dan pembaruan otomatis](https://github.com/indrautomoputra/indrautomoputra/pull/1) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
-- [Tambahkan README versi bahasa Inggris](https://github.com/indrautomoputra/aiot_imora/pull/6) di [aiot_imora](https://github.com/indrautomoputra/aiot_imora) (digabung)
+- [Mode terang sebagai bawaan, rapikan sidebar, header, tabel, dan ikon](https://github.com/indrautomoputra/peta-risiko-palopo/pull/8) di [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) (digabung)
+- [Pakai sidebar, mode gelap dan terang, serta ikon RC Style Guide](https://github.com/indrautomoputra/peta-risiko-palopo/pull/7) di [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) (digabung)
+- [Rancang ulang halaman web dan tampilkan data dokumen](https://github.com/indrautomoputra/peta-risiko-palopo/pull/6) di [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) (digabung)
+- [Tambah halaman web untuk GitHub Pages](https://github.com/indrautomoputra/peta-risiko-palopo/pull/5) di [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) (digabung)
+- [Tambah layer dalam format SHP](https://github.com/indrautomoputra/peta-risiko-palopo/pull/4) di [peta-risiko-palopo](https://github.com/indrautomoputra/peta-risiko-palopo) (digabung)
 
 <!-- AKTIVITAS:SELESAI -->
