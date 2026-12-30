@@ -39,18 +39,18 @@
 
 | Tanggal | Repo | Perubahan terakhir |
 |---|---|---|
-| 2026-12-29 | [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) | [Tambah menu Bekal lapangan: daftar periksa dan tugas tim](https://github.com/indrautomoputra/ENA_toolkit/commit/528338c133d6529dafee049d56b9e5f5ca1854e4) |
-| 2026-12-28 | [imora](https://github.com/indrautomoputra/imora) | [Add EOC PMI Sulawesi Selatan to portfolio](https://github.com/indrautomoputra/imora/commit/a86d0c5396d0a3b0199619aaf21c7c11dced7633) |
+| 2026-12-30 | [imora](https://github.com/indrautomoputra/imora) | [Tambah Situs IM PMI Sulawesi Selatan ke portofolio versi 1](https://github.com/indrautomoputra/imora/commit/d42dd8608f7307e4d334de6cd3fa28673e92f129) |
+| 2026-12-30 | [rc-style-guide](https://github.com/indrautomoputra/rc-style-guide) | [Create CNAME](https://github.com/indrautomoputra/rc-style-guide/commit/4877780bd951991968a735322023032ed0951f0c) |
+| 2026-12-30 | [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) | [Create CNAME](https://github.com/indrautomoputra/ENA_toolkit/commit/a135ea90a08404c94376f5a02d18c8381c776537) |
+| 2026-12-30 | [elearning-im](https://github.com/indrautomoputra/elearning-im) | [Create CNAME](https://github.com/indrautomoputra/elearning-im/commit/0a100923ee85188d2c04b5f48a5caedc666aa2ce) |
 | 2026-12-28 | [aiot_imora](https://github.com/indrautomoputra/aiot_imora) | [Tambahkan README versi bahasa Inggris](https://github.com/indrautomoputra/aiot_imora/commit/b5334130d7be9856423cfaff7861515f5592a4d9) |
-| 2026-12-25 | [rc-style-guide](https://github.com/indrautomoputra/rc-style-guide) | [Tambah ikon EOC (pusat operasi darurat)](https://github.com/indrautomoputra/rc-style-guide/commit/b97f78e8f48248d8df6248b99877f81629ecc78b) |
-| 2026-12-20 | [elearning-im](https://github.com/indrautomoputra/elearning-im) | [Terapkan panduan gaya IFRC di seluruh situs](https://github.com/indrautomoputra/elearning-im/commit/ab83a605e751c87b50c249d7d84fee8435330756) |
 
 ### Pull request terbaru
 
-- [Tambah menu Bekal lapangan](https://github.com/indrautomoputra/ENA_toolkit/pull/13) di [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) (digabung)
-- [Tambah menu Standar Sphere](https://github.com/indrautomoputra/ENA_toolkit/pull/12) di [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) (digabung)
-- [Tambah EOC PMI Sulawesi Selatan ke portofolio](https://github.com/indrautomoputra/imora/pull/1) di [imora](https://github.com/indrautomoputra/imora) (digabung)
-- [Perbaiki tagline dan tambahkan media sosial](https://github.com/indrautomoputra/indrautomoputra/pull/3) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
-- [Sembunyikan tiga repo dari profil](https://github.com/indrautomoputra/indrautomoputra/pull/2) di [indrautomoputra](https://github.com/indrautomoputra/indrautomoputra) (digabung)
+- [Kembalikan situs ke tampilan versi 1](https://github.com/indrautomoputra/imora/pull/8) di [imora](https://github.com/indrautomoputra/imora) (digabung)
+- [Tampilan Proyek dan Lagu, lirik berjalan, dan latar aurora di pemutar](https://github.com/indrautomoputra/imora/pull/7) di [imora](https://github.com/indrautomoputra/imora) (digabung)
+- [Rapikan gaya CV](https://github.com/indrautomoputra/imora/pull/6) di [imora](https://github.com/indrautomoputra/imora) (digabung)
+- [Redesain situs: portofolio dengan konsep pemutar musik](https://github.com/indrautomoputra/imora/pull/5) di [imora](https://github.com/indrautomoputra/imora) (digabung)
+- [Tambah Situs IM PMI Sulsel ke portofolio](https://github.com/indrautomoputra/imora/pull/4) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 
 <!-- AKTIVITAS:SELESAI -->
