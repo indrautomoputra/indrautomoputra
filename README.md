@@ -39,7 +39,7 @@
 
 | Tanggal | Repo | Perubahan terakhir |
 |---|---|---|
-| 2026-12-30 | [imora](https://github.com/indrautomoputra/imora) | [Tambah Situs IM PMI Sulawesi Selatan ke portofolio versi 1](https://github.com/indrautomoputra/imora/commit/d42dd8608f7307e4d334de6cd3fa28673e92f129) |
+| 2027-01-02 | [imora](https://github.com/indrautomoputra/imora) | [Tampilan tata surya penuh: planet HD, animasi, satelit, dan musik amb…](https://github.com/indrautomoputra/imora/commit/691e30c6205038d215683ae18a330bca28c9484e) |
 | 2026-12-30 | [rc-style-guide](https://github.com/indrautomoputra/rc-style-guide) | [Create CNAME](https://github.com/indrautomoputra/rc-style-guide/commit/4877780bd951991968a735322023032ed0951f0c) |
 | 2026-12-30 | [ENA_toolkit](https://github.com/indrautomoputra/ENA_toolkit) | [Create CNAME](https://github.com/indrautomoputra/ENA_toolkit/commit/a135ea90a08404c94376f5a02d18c8381c776537) |
 | 2026-12-30 | [elearning-im](https://github.com/indrautomoputra/elearning-im) | [Create CNAME](https://github.com/indrautomoputra/elearning-im/commit/0a100923ee85188d2c04b5f48a5caedc666aa2ce) |
@@ -47,10 +47,10 @@
 
 ### Pull request terbaru
 
+- [Tampilan tata surya penuh: planet HD, animasi, satelit, dan musik amb…](https://github.com/indrautomoputra/imora/pull/9) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 - [Kembalikan situs ke tampilan versi 1](https://github.com/indrautomoputra/imora/pull/8) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 - [Tampilan Proyek dan Lagu, lirik berjalan, dan latar aurora di pemutar](https://github.com/indrautomoputra/imora/pull/7) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 - [Rapikan gaya CV](https://github.com/indrautomoputra/imora/pull/6) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 - [Redesain situs: portofolio dengan konsep pemutar musik](https://github.com/indrautomoputra/imora/pull/5) di [imora](https://github.com/indrautomoputra/imora) (digabung)
-- [Tambah Situs IM PMI Sulsel ke portofolio](https://github.com/indrautomoputra/imora/pull/4) di [imora](https://github.com/indrautomoputra/imora) (digabung)
 
 <!-- AKTIVITAS:SELESAI -->
